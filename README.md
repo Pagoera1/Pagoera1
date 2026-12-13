@@ -10,7 +10,7 @@ Pagoera combines local payment methods across Latin America, Europe and the US (
 
 ## Markets
 
-[High-risk merchant accounts](https://pagoera.com/en/services/high-risk-merchant-account.html) · [Latin America payments](https://pagoera.com/en/latin-america-payments.html) · [Pix para empresas](https://pagoera.com/pt/pix-para-empresas.html) · [Pasarela de pagos México](https://pagoera.com/es/pasarela-de-pagos-mexico.html) · [Pasarela de pagos Colombia](https://pagoera.com/es/pasarela-de-pagos-colombia.html)
+[High-risk merchant accounts](https://pagoera.com/en/services/high-risk-merchant-account) · [Latin America payments](https://pagoera.com/en/latin-america-payments) · [Pix para empresas](https://pagoera.com/pt/pix-para-empresas) · [Pasarela de pagos México](https://pagoera.com/es/pasarela-de-pagos-mexico) · [Pasarela de pagos Colombia](https://pagoera.com/es/pasarela-de-pagos-colombia)
 
 ## Latest articles
 
