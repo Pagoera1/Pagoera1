@@ -6,7 +6,11 @@ Pagoera combines local payment methods across Latin America, Europe and the US (
 
 ## Links
 
-[Website](https://pagoera.com) · [Blog on DEV](https://dev.to/pagoera) · [X](https://x.com/Pagoera) · [YouTube](https://www.youtube.com/@Pagoera) · [Crunchbase](https://www.crunchbase.com/organization/pagoera)
+[Website](https://pagoera.com) · [Blog on DEV](https://dev.to/pagoera) · [Instagram](https://www.instagram.com/pagoera) · [X](https://x.com/Pagoera) · [YouTube](https://www.youtube.com/@Pagoera) · [Crunchbase](https://www.crunchbase.com/organization/pagoera)
+
+## Markets
+
+[High-risk merchant accounts](https://pagoera.com/en/services/high-risk-merchant-account.html) · [Latin America payments](https://pagoera.com/en/latin-america-payments.html) · [Pix para empresas](https://pagoera.com/pt/pix-para-empresas.html) · [Pasarela de pagos México](https://pagoera.com/es/pasarela-de-pagos-mexico.html) · [Pasarela de pagos Colombia](https://pagoera.com/es/pasarela-de-pagos-colombia.html)
 
 ## Latest articles
 
