@@ -8,12 +8,16 @@ Pagoera combines local payment methods across Latin America, Europe and the US (
 
 [Website](https://pagoera.com) · [Blog on DEV](https://dev.to/pagoera) · [X](https://x.com/Pagoera) · [YouTube](https://www.youtube.com/@Pagoera) · [Crunchbase](https://www.crunchbase.com/organization/pagoera)
 
-## Latest article
+## Latest articles
 
-[How Foreign Merchants Can Accept Pix Payments in Brazil: A Practical Guide](https://dev.to/pagoera/how-foreign-merchants-can-accept-pix-payments-in-brazil-a-practical-guide-23f7)
+[How Foreign Merchants Can Accept PSE Payments in Colombia](https://dev.to/pagoera/how-foreign-merchants-can-accept-pse-payments-in-colombia-a-practical-guide-4dd2)
+
+[How Foreign Merchants Can Accept SPEI Payments in Mexico](https://dev.to/pagoera/how-foreign-merchants-can-accept-spei-payments-in-mexico-a-practical-guide-17am)
+
+[How Foreign Merchants Can Accept Pix Payments in Brazil](https://dev.to/pagoera/how-foreign-merchants-can-accept-pix-payments-in-brazil-a-practical-guide-23f7)
 
 ## Contact
 
 Business enquiries: bizdev@pagoera.com
 
-Pagoera is operated by Blackstone Interactive Ltd, registered in the United Kingdom. All services are subject to merchant and compliance approval.
+All services are subject to merchant and compliance approval.
